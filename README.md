@@ -12,7 +12,9 @@
 
 バックエンド開発を軸に、SRE・セキュリティの経験も持つソフトウェアエンジニア（エンジニア歴 11年以上）。「技術でビジネスを加速させる」ことを信条に、サービスの信頼性と安全性を土台として、アプリケーションの設計・開発から運用・監視、DevSecOpsまで一貫して取り組めることが強み。
 
-PHPを中心に、Symfony製のECパッケージ「EC-CUBE」の本体開発とWeb API（OAuth 2.0 / GraphQL）の設計・開発をリード。Classiでは高負荷サービス（最大RPS 6,000 / DAU 640,000）のテックリードを務め、Laravelへのレガシー刷新を主導。PO・SM・開発者を兼任してスクラムを導入・定着（認定スクラムマスター）。その後、セキュリティエンジニア、SREへと領域を広げ、IaCによるクラウドのガードレール整備、脆弱性診断の開発サイクルへの組み込み（Shift Left）、生成AIを活用したアラート対応の標準化を推進。チームを巻き込んで仕組み化を進める実行力と、OSS・コミュニティ運営の実績を持つ。
+PHPを中心に、Symfony製のECパッケージ「EC-CUBE」の本体開発とWeb API（OAuth 2.0 / GraphQL）の設計・開発をリード。Classiでは高負荷サービス（最大RPS 6,000 / DAU 640,000）のテックリードを務め、Laravelへのレガシー刷新を主導。PO・SM・開発者を兼任してスクラムを導入・定着（認定スクラムマスター）。
+
+その後、セキュリティエンジニア、SREへと領域を広げ、IaCによるクラウドのガードレール整備、脆弱性診断の開発サイクルへの組み込み（Shift Left）、生成AIを活用したアラート対応の標準化を推進。チームを巻き込んで仕組み化を進める実行力と、OSS・コミュニティ運営の実績を持つ。
 
 
 ## 実績ハイライト / Achievements
@@ -20,7 +22,7 @@ PHPを中心に、Symfony製のECパッケージ「EC-CUBE」の本体開発とW
 ### バックエンド開発
 
 - **高負荷サービスの性能改善と安定運用（2021/10–2023/03）**
-  - 学校向けのコミュニケーション関連サービス（最大RPS 6,000 / DAU 640,000）で、登校時間帯や一斉連絡時のアクセス急増に対応。時間帯とリソース使用率を組み合わせたオートスケールを設定し、監視の強化によりボトルネックを解消。障害時はインシデントコマンダーとして対応を指揮し、ポストモーテムを主導。
+  - 学校向けのコミュニケーション関連サービス（最大RPS 6,000 / DAU 640,000）で、登校時間帯や一斉連絡時のアクセス急増に対応。時間帯とリソース使用率を組み合わせたオートスケールを設定し、監視を強化してボトルネックを特定し、解消。障害時はインシデントコマンダーとして対応を指揮し、ポストモーテムを主導。
 - **レガシーシステムの刷新（2021/10–2023/03）**
   - PHP7 / FuelPHP / AngularJSからPHP8 / Laravel / Angularへの移行を主導し、リリースの安定化と保守性・開発生産性の向上を実現。
 - **EC-CUBE Web APIプラグインの開発（2020/01–2020/09）**
@@ -56,16 +58,17 @@ PHPを中心に、Symfony製のECパッケージ「EC-CUBE」の本体開発とW
 ## スキル / Skills
 
 - **バックエンド**：PHP / Laravel / Symfony / FuelPHP / Doctrine / Twig / PHPUnit
-- **API・認可**：GraphQL / OAuth 2.0
+- **API・認証認可**：GraphQL / OAuth 2.0
 - **データベース**：MySQL / PostgreSQL / SQLite
 - **フロントエンド**：JavaScript / Angular / HTML / CSS / SCSS
 - **クラウド・IaC**：AWS / Google Cloud / さくらのクラウド / Terraform / Docker
 - **CI/CD・テスト**：GitHub Actions / CircleCI / Travis CI / AWS CodeDeploy / Renovate / Selenium
 - **監視・運用**：Datadog / Sentry / Runbook整備 / インシデント指揮
-- **セキュリティ**：XDR（Taegis XDR）/ EDR（CrowdStrike Falcon）/ CASB（Microsoft Defender for Cloud Apps）/ AWS GuardDuty / AWS Security Hub / 脆弱性診断（AeyeScan）/ Microsoft Entra ID / Google Workspace / 脆弱性管理 / ISMS（ISO/IEC 27001/27017）
+- **セキュリティ製品**：XDR（Taegis XDR）/ EDR（CrowdStrike Falcon）/ CASB（Microsoft Defender for Cloud Apps）/ AWS GuardDuty / AWS Security Hub / Microsoft Entra ID / Google Workspace
+- **セキュリティ運用・ガバナンス**：脆弱性診断（AeyeScan）/ 脆弱性管理 / ISMS（ISO/IEC 27001/27017）
 - **生成AI**：Claude Code / Claude Cowork / Claude Agent Skills
 - **開発の進め方**：テックリード / スクラム（PO・SM・開発者を兼任）/ コードレビュー
-- **開発ツール**：Git / GitHub / Jira / Linux
+- **開発ツール・OS**：Git / GitHub / Jira / Linux
 
 
 ## 職務経歴 / Work Experience
